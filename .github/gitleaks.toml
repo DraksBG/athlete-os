@@ -1,0 +1,25 @@
+title = "AthleteOS gitleaks config"
+
+# Use the upstream defaults plus AthleteOS-specific allow/deny rules.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allowed paths for placeholder values"
+paths = [
+  '''(^|/)\.env\.example$''',
+  '''(^|/)docs/.*\.md$''',
+  '''(^|/).*README\.md$''',
+]
+
+[[rules]]
+id = "athleteos-ingest-key"
+description = "AthleteOS ingest bearer key (must never appear in git)"
+regex = '''ATHLETEOS_INGEST_KEY\s*=\s*[A-Za-z0-9]{32,}'''
+tags = ["secret", "athleteos"]
+
+[[rules]]
+id = "garmin-password"
+description = "Garmin password env value"
+regex = '''GARMIN_PASSWORD\s*=\s*\S{6,}'''
+tags = ["secret", "garmin"]

@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "fetched_at": "2026-05-10T12:12:29.515629Z",
+  "files": [
+    {
+      "path": "daily-summary.json",
+      "sha256": "1480c125628f8297acd78728dd4fc26cfbf596706bf9a0afcccdde36b3ba9970",
+      "type": "daily_summary"
+    },
+    {
+      "path": "hrv.json",
+      "sha256": "111309e043563c4d660b7187d440eaf6155b78893c86bddade3880508d90ba6d",
+      "type": "hrv"
+    },
+    {
+      "path": "sleep.json",
+      "sha256": "fb71419a21d7843c147a3c485d9bf0dd36cbb1b107b4e392817a092203cecdcd",
+      "type": "sleep"
+    },
+    {
+      "path": "stress.json",
+      "sha256": "4ca29ac7352e2f69cea0c9dd409771f3af6b9eea90671a2b21e1dfd7b69f900f",
+      "type": "stress"
+    },
+    {
+      "path": "body-battery.json",
+      "sha256": "b43b9514bf1877de43b787a6c4c436268a654a15b93f4d98e264f0cba102932f",
+      "type": "body_battery"
+    },
+    {
+      "path": "training-readiness.json",
+      "sha256": "0906118b5ec80a1e8ef09ecdc90cdd82f8f7037421de79226097155e078f7fa2",
+      "type": "training_readiness"
+    },
+    {
+      "path": "training-status.json",
+      "sha256": "c9ac8969bcca6536c496fd2d2aecd11eebbf3f5dbe344a895a150f9ee2a038f4",
+      "type": "training_status"
+    },
+    {
+      "path": "max-metrics.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "type": "max_metrics"
+    },
+    {
+      "path": "activities.json",
+      "sha256": "039dbdc29a55aeccb3f2f509cd09d285d89f6a61757a8daeddfdf0f1b2522bff",
+      "type": "activities"
+    }
+  ],
+  "garmin_account_hash": "deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
+  "schema_version": 1,
+  "source": "python-garminconnect",
+  "sync_date": "2026-05-10",
+  "warnings": []
+}

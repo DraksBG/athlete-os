@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Web (typecheck · lint · test · build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        run: pnpm -r --parallel typecheck
+
+      - name: Lint
+        run: pnpm -r --parallel lint
+
+      - name: Test
+        run: pnpm -r --parallel test
+
+      - name: Build
+        run: pnpm --filter web build
+        env:
+          # Build must not require real secrets — use placeholders.
+          DATABASE_URL: postgres://athleteos:athleteos@localhost:5432/athleteos
+          AUTH_SECRET: ci-placeholder-secret-do-not-use-in-prod
+          AUTH_URL: http://localhost:3000
+          ATHLETEOS_INGEST_KEY: ci-placeholder
+
+  worker:
+    name: Garmin Sync Worker (pytest · ruff · mypy)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: apps/garmin-sync
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        run: curl -LsSf https://astral.sh/uv/install.sh | sh
+
+      - name: Sync deps
+        run: $HOME/.local/bin/uv sync --extra dev
+
+      - name: Lint (ruff)
+        run: $HOME/.local/bin/uv run ruff check .
+
+      - name: Type check (mypy)
+        run: $HOME/.local/bin/uv run mypy athleteos_garmin_sync
+
+      - name: Test
+        run: $HOME/.local/bin/uv run pytest
+
+  secret-scan:
+    name: Secret scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        with:
+          config-path: .github/gitleaks.toml
+        continue-on-error: true

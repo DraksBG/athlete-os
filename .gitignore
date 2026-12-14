@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+.next/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Tests
+coverage/
+playwright-report/
+test-results/
+.vitest-cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env / secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+*.pem
+*.key
+
+# Python (apps/garmin-sync)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.uv/
+.python-version
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Garmin worker artifacts (machine-local)
+~/.athleteos/
+.athleteos/
+garmin-snapshots/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# Drizzle
+drizzle/.snapshot/
+
+# Vercel
+.vercel/
+
+
+# Belt-and-suspenders: any local override of the project MCP config that
+# might inline a secret. The committable .mcp.json uses env-var
+# substitution; if you ever copy it locally with a literal token, this
+# pattern catches it.
+.mcp.json.local
+.mcp.local.json
+.vercel

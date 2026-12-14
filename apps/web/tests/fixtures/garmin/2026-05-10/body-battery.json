@@ -1,0 +1,79 @@
+[
+  {
+    "bodyBatteryActivityEvent": [
+      {
+        "bodyBatteryImpact": 3,
+        "durationInMilliseconds": 5700000,
+        "eventStartTimeGmt": "2026-05-10T03:59:08.0",
+        "eventType": "SLEEP",
+        "feedbackType": "NONE",
+        "shortFeedback": "NONE",
+        "timezoneOffset": 10800000
+      },
+      {
+        "bodyBatteryImpact": 8,
+        "durationInMilliseconds": 5580000,
+        "eventStartTimeGmt": "2026-05-10T06:57:06.0",
+        "eventType": "NAP",
+        "feedbackType": "NAP_RECOVERING_BODY_BATTERY_INCREASE",
+        "shortFeedback": "RESTFUL_NAP",
+        "timezoneOffset": 10800000
+      }
+    ],
+    "bodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "VERY_LOW",
+      "eventTimestampGmt": "2026-05-10T10:44:03.0",
+      "feedbackLongType": "DAY_RECOVERING_AND_INACTIVE_AND_BB_LOW_MORNING_AND_NOW",
+      "feedbackShortType": "DAY_RECOVERING_AND_INACTIVE"
+    },
+    "bodyBatteryValueDescriptorDTOList": [
+      {
+        "bodyBatteryValueDescriptorIndex": 0,
+        "bodyBatteryValueDescriptorKey": "timestamp"
+      },
+      {
+        "bodyBatteryValueDescriptorIndex": 1,
+        "bodyBatteryValueDescriptorKey": "bodyBatteryLevel"
+      }
+    ],
+    "bodyBatteryValuesArray": [
+      [
+        1778360400000,
+        34
+      ],
+      [
+        1778377320000,
+        15
+      ],
+      [
+        1778378580000,
+        13
+      ],
+      [
+        1778383980000,
+        10
+      ],
+      [
+        1778401620000,
+        20
+      ],
+      [
+        1778412960000,
+        6
+      ]
+    ],
+    "charged": 14,
+    "date": "2026-05-10",
+    "drained": 43,
+    "endOfDayBodyBatteryDynamicFeedbackEvent": {
+      "bodyBatteryLevel": "LOW",
+      "eventTimestampGmt": "2026-05-10T00:53:23.0",
+      "feedbackLongType": "SLEEP_TIME_PASSED_RECOVERING_AND_INACTIVE_AND_BB_LOW",
+      "feedbackShortType": "SLEEP_TIME_PASSED_RECOVERING_AND_INACTIVE"
+    },
+    "endTimestampGMT": "2026-05-10T12:03:00.0",
+    "endTimestampLocal": "2026-05-10T15:03:00.0",
+    "startTimestampGMT": "2026-05-09T21:00:00.0",
+    "startTimestampLocal": "2026-05-10T00:00:00.0"
+  }
+]

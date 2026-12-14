@@ -1,0 +1,105 @@
+{
+  "heatAltitudeAcclimationDTO": null,
+  "mostRecentTrainingLoadBalance": {
+    "metricsTrainingLoadBalanceDTOMap": {
+      "3618434277": {
+        "calendarDate": "2026-05-10",
+        "deviceId": 1000000,
+        "monthlyLoadAerobicHigh": 110.84,
+        "monthlyLoadAerobicHighTargetMax": 732,
+        "monthlyLoadAerobicHighTargetMin": 391,
+        "monthlyLoadAerobicLow": 1055.33,
+        "monthlyLoadAerobicLowTargetMax": 604,
+        "monthlyLoadAerobicLowTargetMin": 285,
+        "monthlyLoadAnaerobic": 35.75,
+        "monthlyLoadAnaerobicTargetMax": 273,
+        "monthlyLoadAnaerobicTargetMin": 116,
+        "primaryTrainingDevice": true,
+        "trainingBalanceFeedbackPhrase": "AEROBIC_HIGH_SHORTAGE"
+      }
+    },
+    "recordedDevices": [
+      {
+        "category": 0,
+        "deviceId": 1000000,
+        "deviceName": "Forerunner 970",
+        "imageURL": "https://res.garmin.com/en/products/010-02969-10/v/cf-sm-2x3.png"
+      }
+    ],
+    "userId": 1000006
+  },
+  "mostRecentTrainingStatus": {
+    "lastPrimarySyncDate": "2026-05-10",
+    "latestTrainingStatusData": {
+      "3618434277": {
+        "acuteTrainingLoadDTO": {
+          "acwrPercent": 43,
+          "acwrStatus": "OPTIMAL",
+          "acwrStatusFeedback": "FEEDBACK_2",
+          "dailyAcuteChronicWorkloadRatio": 0.74,
+          "dailyTrainingLoadAcute": 284,
+          "dailyTrainingLoadChronic": 333,
+          "maxTrainingLoadChronic": 493.75,
+          "minTrainingLoadChronic": 260.44
+        },
+        "calendarDate": "2026-05-10",
+        "deviceId": 1000000,
+        "fitnessTrend": 2,
+        "fitnessTrendSport": "RUNNING",
+        "loadLevelTrend": null,
+        "loadTunnelMax": null,
+        "loadTunnelMin": null,
+        "primaryTrainingDevice": true,
+        "sinceDate": "2026-05-06",
+        "sport": "RUNNING",
+        "subSport": "GENERIC",
+        "timestamp": 1778391306000,
+        "trainingPaused": false,
+        "trainingStatus": 4,
+        "trainingStatusFeedbackPhrase": "MAINTAINING_2",
+        "weeklyTrainingLoad": null
+      }
+    },
+    "recordedDevices": [
+      {
+        "category": 0,
+        "deviceId": 1000000,
+        "deviceName": "Forerunner 970",
+        "imageURL": "https://res.garmin.com/en/products/010-02969-10/v/cf-sm-2x3.png"
+      }
+    ],
+    "showSelector": false,
+    "userId": 1000006
+  },
+  "mostRecentVO2Max": {
+    "cycling": null,
+    "generic": {
+      "calendarDate": "2026-04-27",
+      "fitnessAge": null,
+      "fitnessAgeDescription": null,
+      "maxMetCategory": 0,
+      "vo2MaxPreciseValue": 43.34,
+      "vo2MaxValue": 50.0
+    },
+    "heatAltitudeAcclimation": {
+      "acclimationPercentage": 0,
+      "altitudeAcclimation": 0,
+      "altitudeAcclimationDate": "2026-05-09",
+      "altitudeAcclimationLocalTimestamp": "2026-05-09T23:57:26.0",
+      "altitudeTrend": null,
+      "calendarDate": "2026-05-09",
+      "currentAltitude": 179,
+      "heatAcclimationDate": "2026-05-09",
+      "heatAcclimationPercentage": 0,
+      "heatTrend": null,
+      "previousAcclimationPercentage": 0,
+      "previousAltitude": 0,
+      "previousAltitudeAcclimation": 0,
+      "previousAltitudeAcclimationDate": "2026-05-09",
+      "previousHeatAcclimationDate": "2026-05-09",
+      "previousHeatAcclimationPercentage": 0
+    },
+    "userId": 1000006
+  },
+  "userId": 1000006
+}

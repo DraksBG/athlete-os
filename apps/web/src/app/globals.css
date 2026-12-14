@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens — see docs/DESIGN.md §3.
+   Never hard-code hex/rgb in components; reference these via Tailwind utilities. */
+@layer base {
+  :root {
+    /* Surfaces */
+    --background-base: 222 47% 5%;
+    --background-surface: 224 35% 9%;
+    --background-elevated: 224 32% 13%;
+    --background-glass: 224 32% 13% / 0.72;
+
+    /* Text */
+    --text-primary: 0 0% 98%;
+    --text-secondary: 220 14% 75%;
+    --text-muted: 220 10% 52%;
+
+    /* Borders */
+    --border-subtle: 220 18% 18%;
+    --border-strong: 220 18% 28%;
+
+    /* Brand accents */
+    --accent-primary: 165 85% 55%;
+    --accent-secondary: 250 90% 68%;
+    --accent-tertiary: 198 95% 55%;
+
+    /* Readiness status */
+    --status-prime: 165 85% 55%;
+    --status-good: 190 90% 55%;
+    --status-caution: 42 95% 58%;
+    --status-recovery: 25 95% 60%;
+    --status-risk: 10 90% 60%;
+
+    /* Radii */
+    --radius-card: 1.25rem;
+    --radius-pill: 9999px;
+  }
+
+  html,
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}

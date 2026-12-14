@@ -287,7 +287,8 @@ def sync_backfill_cmd(
     fatal_count = 0
 
     for i, d in enumerate(target_dates):
-        manifest_path = cfg.raw_dir / f"{d.year:04d}" / f"{d.month:02d}" / f"{d.day:02d}" / "manifest.json"
+        day_dir = cfg.raw_dir / f"{d.year:04d}" / f"{d.month:02d}" / f"{d.day:02d}"
+        manifest_path = day_dir / "manifest.json"
         if skip_existing and manifest_path.exists():
             summary.add_row(d.isoformat(), "-", "-", "skip (exists)")
             total_skipped += 1
